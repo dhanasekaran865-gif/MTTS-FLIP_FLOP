@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="mttsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="22" fill="#071329" stroke="url(#mttsGrad)" stroke-width="2.5"/>
+  <circle cx="60" cy="54" r="32" stroke="#0EA5E9" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="60" cy="54" r="22" stroke="#00F5FF" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Dish & signal arcs -->
+  <path d="M40 66 C48 54, 72 54, 80 66" stroke="url(#mttsGrad)" stroke-width="3" stroke-linecap="round" filter="url(#glow)"/>
+  <line x1="60" y1="56" x2="60" y2="38" stroke="#00F5FF" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="60" cy="36" r="3.5" fill="#00F5FF" filter="url(#glow)"/>
+  <path d="M49 28 A16 16 0 0 1 71 28" stroke="#00F5FF" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <path d="M43 22 A24 24 0 0 1 77 22" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" opacity="0.55"/>
+  <!-- Base & label -->
+  <path d="M52 74 L60 66 L68 74" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="60" y="96" text-anchor="middle" fill="#E0F7FF" font-family="sans-serif" font-weight="800" font-size="15" letter-spacing="2.5">MTTS</text>
+</svg>

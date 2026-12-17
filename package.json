@@ -1,0 +1,24 @@
+{
+  "name": "mtts-memory-mission",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MTTS Memory Mission - Interactive Memory & Learning Game for the IEEE MTTS Club",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.1.1",
+    "@fontsource/jetbrains-mono": "^5.1.1",
+    "@fontsource/orbitron": "^5.1.1",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.5"
+  }
+}
