@@ -35,6 +35,14 @@
    ```
    Use the **Full Screen** button in the top-right bar (or `F11`) for stall kiosk display.
 
+## Live Deployment & Stall QR Code
+
+- **Live URL (GitHub Pages):** https://dhanasekaran865-gif.github.io/MTTS-FLIP_FLOP/
+- **Printable Stall QR Assets:** Located in `stall-qr/`:
+  - `stall-qr/mtts-memory-mission-qr.png` (high-res QR image)
+  - `stall-qr/mtts-memory-mission-qr.svg` (vector QR)
+  - `stall-qr/mtts-stall-poster.html` (printable stall poster)
+
 ## Customizing the Club Logo & Component Photos
 
 - **Club Logo:** Replace `public/images/mtts-logo.svg` with your official MTTS Club logo (keep the same filename, or update the path in `src/components/TopBar.jsx` and `src/components/HomeScreen.jsx`).
